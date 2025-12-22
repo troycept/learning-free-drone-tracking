@@ -1,0 +1,58 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyo
+*.pyd
+
+# Video files (too large for git)
+*.mp4
+*.avi
+*.mov
+
+# Temporary analysis files
+*.jpg
+*.png
+frame_*.jpg
+*_frame_*.jpg
+check_*.jpg
+zoom_*.jpg
+template_*.jpg
+drone_*.jpg
+motion_detected.jpg
+first_frame*.jpg
+
+# Logs
+*.log
+*.txt
+aggressive_log.txt
+redetect_log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+*.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Keep ground truth JSON files (small and important)
+!ground_truth*.json
+!camera_motion_analysis.json
+
